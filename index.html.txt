@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الموقع قيد الإنشاء</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #222, #444);
+      color: #f9f9f9;
+      font-family: "Tahoma", sans-serif;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin: 0;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.2em;
+      color: #ffd700;
+    }
+    p {
+      font-size: 1.2em;
+      opacity: 0.8;
+    }
+    .footer {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <h1>🚧 الموقع قيد الإنشاء 🚧</h1>
+  <p>نحن نعمل على إطلاق موقعنا قريبًا، ترقبونا!</p>
+  <div class="footer">© <span id="year"></span> جميع الحقوق محفوظة.</div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
