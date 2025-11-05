@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طلبات / تواصل | صور جوية قديمة</title>
+<style>
+body {margin:0; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; font-family:Tahoma,sans-serif; background:linear-gradient(135deg,#111,#222); color:#f9f9f9; text-align:center; overflow:hidden;}
+.overlay {position:absolute; inset:0; background-image:repeating-linear-gradient(45deg, rgba(255,215,0,0.1) 0, rgba(255,215,0,0.1) 2px, transparent 2px, transparent 20px), repeating-linear-gradient(-45deg, rgba(255,215,0,0.1) 0, rgba(255,215,0,0.1) 2px, transparent 2px, transparent 20px); z-index:0;}
+h1 {font-size:2.2em; color:#ffd700; margin-bottom:0.5em; z-index:1;}
+p {font-size:1.1em; color:#ddd; max-width:600px; z-index:1; line-height:1.6;}
+.whatsapp-btn {display:inline-block; margin-top:20px; background-color:#25D366; color:white; padding:12px 24px; border-radius:30px; font-size:1.1em; text-decoration:none; font-weight:bold; transition:0.3s; z-index:1;}
+.whatsapp-btn:hover {background-color:#1ebe5d;}
+footer {position:absolute; bottom:10px; width:100%; text-align:center; color:#aaa; font-size:0.9em; z-index:1;}
+</style>
+</head>
+<body>
+<div class="overlay"></div>
+<h1>طلبات / تواصل</h1>
+<p>يمكنك الآن إرسال طلبك مباشرة عبر واتساب أو التواصل معنا لأي استفسار بخصوص تنزيل الصور الجوية القديمة لأي موقع في العالم.</p>
+<a class="whatsapp-btn" href="https://wa.me/967777514349" target="_blank">💬 إرسال رسالة عبر واتساب</a>
+<p style="margin-top:15px; color:#ffd700;">أو عبر البريد الإلكتروني: <strong>info@yourdomain.com</strong></p>
+<p style="margin-top:15px;"><a href="index.html" style="color:#ffd700; text-decoration:none;">🏠 الصفحة الرئيسية</a> | <a href="about.html" style="color:#ffd700; text-decoration:none;">ℹ️ حول المشروع</a> | <a href="gallery.html" style="color:#ffd700; text-decoration:none;">📸 معرض الصور</a></p>
+<footer>© <span id="year"></span> جميع الحقوق محفوظة | مكتب مختار للاستشارات الهندسية</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

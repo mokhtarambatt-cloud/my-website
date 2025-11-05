@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معرض الصور | صور جوية قديمة</title>
+<style>
+body {margin:0; font-family:Tahoma,sans-serif; background:linear-gradient(135deg,#111,#222); color:#f9f9f9; text-align:center;}
+h1 {color:#ffd700; margin:20px 0;}
+.gallery {display:flex; flex-wrap:wrap; justify-content:center; gap:20px; padding:0 10px 50px 10px;}
+.card {background:#222; border-radius:10px; overflow:hidden; width:250px; box-shadow:0 4px 8px rgba(0,0,0,0.3);}
+.card img {width:100%; height:auto;}
+.card .info {padding:10px; text-align:right; direction:rtl;}
+.card .info h3 {margin:0 0 5px 0; font-size:1.1em; color:#ffd700;}
+.card .info p {margin:0; font-size:0.95em; color:#ddd;}
+footer {color:#aaa; font-size:0.9em; margin:30px 0 10px 0;}
+a {color:#ffd700; text-decoration:none;}
+</style>
+</head>
+<body>
+<h1>📷 معرض الصور الجوية القديمة</h1>
+<div class="gallery">
+  <div class="card">
+    <img src="images/sample1.jpg" alt="صورة 1">
+    <div class="info"><h3>صورة 1</h3><p>الوصف: المدينة القديمة عام 1985</p><p>التاريخ: 1985</p></div>
+  </div>
+  <div class="card">
+    <img src="images/sample2.jpg" alt="صورة 2">
+    <div class="info"><h3>صورة 2</h3><p>الوصف: المنطقة الصناعية في عام 1990</p><p>التاريخ: 1990</p></div>
+  </div>
+  <div class="card">
+    <img src="images/sample3.jpg" alt="صورة 3">
+    <div class="info"><h3>صورة 3</h3><p>الوصف: حي سكني قديم عام 2000</p><p>التاريخ: 2000</p></div>
+  </div>
+</div>
+<p><a href="index.html">🏠 العودة للصفحة الرئيسية</a> | <a href="about.html">ℹ️ حول المشروع</a> | <a href="contact.html">✉️ الطلبات / تواصل</a></p>
+<footer>© <span id="year"></span> جميع الحقوق محفوظة | مكتب مختار للاستشارات الهندسية</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
